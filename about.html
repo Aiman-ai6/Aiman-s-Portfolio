@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=DM+Serif+Display&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Style -->
+  <style>
+    body { background: #111; font-family: 'DM Sans', sans-serif; color: #F2EDE7; }
+    h1,h2,h3,h4 { font-family: 'DM Serif Display', serif; }
+    .navbar { background: transparent; }
+    .nav-link { color: #CBBFA6 !important; }
+    .nav-link:hover { color: #FFF !important; }
+    .section { padding: 80px 0; border-bottom: 1px solid rgba(255,255,255,0.1); }
+    .img-box { width:260px; height:320px; background:#CBBFA6; border-radius:12px; }
+    .portfolio-grid img { width:100%; border-radius:12px; transition:0.4s; }
+    .portfolio-grid img:hover { transform:scale(1.05); filter:brightness(1.15); }
+    input,textarea { background:#1a1a1a !important; border:1px solid #3a3a3a !important; color:#F2EDE7 !important; border-radius:10px !important; padding:12px !important; }
+    .btn-custom { background:#CBBFA6; color:#111; border-radius:10px; padding:10px 26px; }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg py-3" style="position:fixed; top:0; left:0; width:100%; z-index:1000; background:#111;">
+  <div class="container">
+    <a class="navbar-brand" href="./index.html" style="color:#CBBFA6; font-family:'DM Serif Display', serif;">Aiman Qazi</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+      style="border:none; outline:none;">
+      <span class="navbar-toggler-icon" style="filter:invert(1);"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto gap-3">
+        <li class="nav-item"><a class="nav-link" href="./index.html" style="color:#CBBFA6;">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="./about.html" style="color:#CBBFA6;">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="./portfolio.html" style="color:#CBBFA6;">Portfolio</a></li>
+        <li class="nav-item"><a class="nav-link" href="./contact.html" style="color:#CBBFA6;">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<section id="about" class="section container">
+  <h2 class="mb-4">About Me</h2>
+  <p style="max-width:600px; line-height:1.8;">
+    Hi, I’m Aiman Qazi — a creative who loves soft tones, warm textures, and calm visual storytelling.
+I focus on crafting designs that feel cozy, minimal, and emotionally warm rather than loud or overwhelming. My work blends modern simplicity with elegant.
+  </p>
+
+  <p style="max-width:600px; line-height:1.8;">
+I’m inspired by:
+
+<li>natural light</li>
+
+<li>organic shapes</li>
+
+<li>quiet moments</li>
+
+<li>meaningful details</li>
+
+  </p>
+
+  <p style="max-width:600px; line-height:1.8;">
+I believe that design should feel alive — gentle, intentional, and personal.
+My style leans towards beige palettes, warm browns, clean typography, rounded edges, and smooth modern layout flow.
+  </p>
+
+  <p style="max-width:600px; line-height:1.8;">
+Right now, I’m exploring and developing my portfolio — experimenting with layouts, creative direction, and how visuals can tell stories without saying too much. My goal is not just to create something beautiful, but something that feels like peace when you look at it.
+  </p>
+
+  <p style="max-width:600px; line-height:1.8;">
+This is a space where I share what I create, what inspires me, and the aesthetic I’m growing into.
+  </p>
+
+</section>
+
+
+
+
+
+<footer class="text-center py-3 small" style="color:#CBBFA6;">© 2025 Aiman Qazi</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
